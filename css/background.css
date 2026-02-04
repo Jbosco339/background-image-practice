@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+body{
+    /* background-image: url("../img/img1.jpg"); */
+    background-size: cover;
+    background-position: center;
+    /* background-repeat: no-repeat; */
+    height: 100vh;
+}
+section{
+    width: 100%;
+    /* background-color: darkkhaki; */
+}
+div{
+    width: 60%;
+    background-image: url("../img/img1.jpg");
+     background-size: cover;
+    background-position: center;
+    /* background-repeat: no-repeat; */
+    height: 100%;
+    /* background-color: lightgray; */
+    border: 1px solid lightskyblue;
+    margin: auto;
+}
